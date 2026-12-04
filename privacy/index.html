@@ -4,7 +4,7 @@
 policy</title><link rel="stylesheet" href="/style.css"></head>
 <body><main><header class="site"><a href="/">Fullstride</a></header>
 <h1 id="fullstride-privacy-policy">Fullstride — Privacy policy</h1>
-<p>Last updated: 25 November 2026</p>
+<p>Last updated: 4 December 2026</p>
 <p>Fullstride keeps your health data on your phone. This policy explains
 the little that leaves it, why, and what happens to it.</p>
 <h2 id="who-we-are">Who we are</h2>
@@ -14,7 +14,8 @@ Dubai Property, Dubai, United Arab Emirates (“we”, “us”).</p>
 href="mailto:fullstride.app@gmail.com">fullstride.app@gmail.com</a></strong>.
 We reply within 30 days.</p>
 <p>Fullstride has no account or login. We do not know your name, email,
-phone number or address unless you write to us.</p>
+phone number or address unless you write to us, or give your first name
+when you send feedback.</p>
 <h2 id="what-stays-on-your-phone-and-what-leaves-it">What stays on your
 phone, and what leaves it</h2>
 <p>Everything you log is stored only on your phone. A few things are
@@ -65,26 +66,36 @@ contacted</td>
 <tr class="even">
 <td>A random app id created when you install Fullstride</td>
 <td>Our server</td>
-<td>To apply fair daily limits; it is not an advertising id and is not
-linked to you</td>
+<td>To apply fair daily limits and to check your Plus subscription or
+access code; it is not an advertising id and is not linked to your
+name</td>
 </tr>
 <tr class="odd">
 <td>Purchases</td>
-<td>Google Play</td>
-<td>Google handles payment; we receive only whether your subscription is
-active</td>
+<td>Google Play, then our server</td>
+<td>Google handles payment. The app sends Google’s purchase reference
+to our server, which checks it with Google. We keep a scrambled (hashed)
+copy of it with the plan, its status and end date, linked to the app id;
+never your name, email or card</td>
+</tr>
+<tr class="even">
+<td>A Plus access code, if you enter one</td>
+<td>Our server</td>
+<td>To check the code. We keep a scrambled (hashed) copy of the code,
+the app id it was used on and when it ends</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Feedback you choose to send.</strong> If you use Send
-feedback or “Send this to support”, we receive your message, the app
-version, your phone model and Android version, and the results of the
-app’s own checks. This is sent only when you tap Send, after showing you
-exactly what goes, and is kept in Fullstride’s support records (a Google
-Sheet on Fullstride’s Google account) so we can reply and fix
-problems.</p>
-<p>Nothing we send carries your name, contact details, doses or health
-history. We do not use analytics, advertising or tracking tools.</p>
+feedback or “Send this to support”, we receive your message, your first
+name if you choose to give it, the app version, your phone model and
+which parts of the app you have turned on (and, for a crash report, which
+screen failed). This is sent only when you tap Send, after showing you
+exactly what goes. It passes through our server and is kept in
+Fullstride’s support records (a Google Sheet on Fullstride’s Google
+account) so we can reply and fix problems.</p>
+<p>Nothing we send carries your contact details, doses or health
+history, or your name unless you type it in feedback. We do not use analytics, advertising or tracking tools.</p>
 <p><strong>Backups.</strong> A backup file is created on your phone. It
 leaves the phone only if you choose to save or share it somewhere (for
 example Google Drive or WhatsApp); that copy is then under your control
@@ -110,8 +121,9 @@ them.</p>
 <tr class="odd">
 <td>Our server (run on Cloudflare)</td>
 <td>Receives the request, passes it on, returns the answer</td>
-<td>Not stored; technical logs keep only counts and timings, never
-photos or text</td>
+<td>Photos and meal text are not stored; technical logs keep only counts
+and timings. Plus records (the hashed purchase reference or code, app id,
+plan and end date) are kept while they are needed to give you Plus</td>
 </tr>
 <tr class="even">
 <td>Anthropic (Claude), our AI provider</td>
@@ -128,6 +140,12 @@ href="https://www.anthropic.com/uk-government-internal-ai-safety-policy-response
 <td>Handles subscriptions and payments</td>
 <td>Under Google’s own privacy policy</td>
 </tr>
+<tr class="even">
+<td>Google (Sheets), for our support records</td>
+<td>Stores feedback you choose to send</td>
+<td>Until it is no longer needed to help you or fix the problem, or you
+ask us to delete it</td>
+</tr>
 </tbody>
 </table>
 <p>These providers act on our instructions. We never sell, rent or share
@@ -141,8 +159,10 @@ Fullstride does not store health data outside the UAE.</p>
 <ul>
 <li><strong>Delete your data:</strong> delete any entry in the app, or
 uninstall Fullstride to remove everything on the phone. We hold no copy
-to delete. Backups you saved elsewhere are yours to delete.</li>
-<li><strong>Use the app without sending anything:</strong> log meals by
+of your log. If you sent feedback, or bought Plus or used a code, email
+us and we will delete the records we hold. Backups you saved elsewhere
+are yours to delete.</li>
+<li><strong>Use the app without sending meals or photos:</strong> log meals by
 search, barcode or by hand instead of photo or AI reading.</li>
 <li><strong>Permissions:</strong> the camera (meal and label photos),
 microphone (speaking a meal) and notifications (reminders) are asked for
@@ -150,7 +170,7 @@ only when you first use them, and can be turned off in your phone
 settings.</li>
 <li><strong>Ask us:</strong> email <a
 href="mailto:fullstride.app@gmail.com">fullstride.app@gmail.com</a> to
-ask what we hold (in practice, nothing linked to you) or to raise any
+ask what we hold (in practice, nothing linked to your name) or to raise any
 concern.</li>
 <li><strong>Adults only:</strong> Fullstride is for people aged 18 and
 over. We do not knowingly collect data from anyone younger.</li>
